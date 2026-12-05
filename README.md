@@ -22,10 +22,10 @@ A collection of Agent Skills for Claude (Claude.ai, Claude Code and the Claude A
 
 ### Claude Code
 ```bash
-git clone https://github.com/<owner>/<repo>.git
-cp -r <repo>/logic-audit ~/.claude/skills/        # personal
+git clone https://github.com/emadadwandev/claude-skills.git
+cp -r claude-skills/logic-audit ~/.claude/skills/        # personal
 # or
-cp -r <repo>/logic-audit .claude/skills/          # per project
+cp -r claude-skills/logic-audit .claude/skills/          # per project
 ```
 
 ### Claude.ai
