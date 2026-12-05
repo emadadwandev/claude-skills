@@ -18,6 +18,8 @@ A collection of Agent Skills for Claude (Claude.ai, Claude Code and the Claude A
 6. **Checklists:** logic errors and wasted DB/network work (N+1, duplicate fetches, in-memory filtering, duplicate client requests…).
 7. **Verify, then report:** every finding has `file:line`, a scenario, expected vs actual, and a confidence level (Confirmed / Traced / Suspected).
 
+📄 **See a [sample report](./logic-audit/examples/sample-report.md)** to know what the output looks like.
+
 ## Installation
 
 ### Claude Code
